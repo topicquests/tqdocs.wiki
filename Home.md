@@ -7,7 +7,8 @@ Here we document top level view of TopicQuests development projects, the overall
 * tq -> topicquests
 * ks -> knowledge system
 * os -> opensherlock
-* so there is a structure:
+
+So there is a structure:
 * tq-support is the lowest, most primitive collection of Java code
 * tqks... builds the knowledge platform including topic maps, conceptual graphs, etc
 * tqos... begins the opensherlock layer.
