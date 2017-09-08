@@ -15,8 +15,9 @@ So there is a structure:
 
 ## References on Using Git ##
 
-Vincent Driessen’s [A Successful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/):
+Vincent Driessen’s [A Successful Git Branching Model](http://nvie.com/posts/a-successful-git-branching-model/)
 
 
 Jussi Judin’s [A successful Git branching model considered harmful](https://barro.github.io/2016/02/a-succesful-git-branching-model-considered-harmful/) 
+
 [YC Comments](https://news.ycombinator.com/item?id=11190310)
